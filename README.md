@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Ondřej Macko 👋
 
-<!--
-**ondrejmacko-it/ondrejmacko-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT student from Czechia focused on building practical digital solutions using web technologies, AI tools, automation and IT support skills.
 
-Here are some ideas to get you started:
+I’m currently working on improving my skills in web development, AI-powered applications, APIs, databases, automation and cybersecurity. I enjoy creating useful projects, learning by building and turning ideas into working prototypes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm interested in
+
+* Web development
+* AI tools and local AI assistants
+* Automation
+* IT support
+* Computer hardware and networking
+* Cybersecurity
+* Practical software projects
+
+## Current focus
+
+* Building my personal portfolio
+* Creating demo web projects for local businesses
+* Developing a local AI assistant
+* Learning Git, APIs, databases and deployment
+* Looking for IT internship, summer job or project-based collaboration
+
+## Projects
+
+Soon you will find here:
+
+* Personal portfolio website
+* Business website demo
+* Local AI Assistant
+* Automation demo
+
+## Contact
+
+* LinkedIn: https://www.linkedin.com/in/ondrej-macko-it
+* Location: Milevsko / Tábor, Czechia
